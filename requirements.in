@@ -1,0 +1,12 @@
+# Sunrise Capture runtime/build dependency policy for Python 3.12 on Windows x64.
+PySide6>=6.9,<6.10
+PySide6-Essentials>=6.9,<6.10
+PySide6-Addons>=6.9,<6.10
+shiboken6>=6.9,<6.10
+mss>=10,<11
+Pillow>=12,<13
+numpy>=2.2,<2.3
+opencv-python>=4.12,<4.13
+pywin32>=310,<313; sys_platform == "win32"
+platformdirs>=4.10,<5
+pyinstaller>=6.21,<6.22

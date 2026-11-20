@@ -1,0 +1,35 @@
+{
+  "product_name": "Sunrise Capture",
+  "product_id": "SUNRISE-CAPTURE-WIN-DESKTOP",
+  "product_family": "Sunrise Capture",
+  "publisher_id": "SUNRISE-SOFTWARE",
+  "platform": "windows-desktop",
+  "channel": "stable",
+  "security_profile": "ENTERPRISE_SAFE_UPDATE_POLICY",
+  "update_policy": "NO_POWERSHELL_NO_RUNTIME_REGISTRY",
+  "runtime_powershell_policy": "DISABLED",
+  "runtime_registry_write_policy": "DISABLED",
+  "distribution": {
+    "repository": "https://github.com/Peter-msk/Sunrise_capture",
+    "release_base": "https://github.com/Peter-msk/Sunrise_capture/releases",
+    "latest_json": "https://peter-msk.github.io/Sunrise_capture/latest.json",
+    "notice": "https://peter-msk.github.io/Sunrise_capture/notice.txt"
+  },
+  "file_roles": {
+    "SunriseCapture_Setup.exe": "installer",
+    "SunriseCapture.exe": "main_app",
+    "SunriseCaptureUpdater.exe": "updater"
+  },
+  "purpose": "Windows screen capture, area recording, annotation, and secure update utility for user-initiated workflow.",
+  "identity_note": "SHA256 changes for every rebuilt EXE. Product ID, Security Profile, file names, distribution URLs, and runtime security policies are stable across releases.",
+  "publisher_name": "Sunrise Group",
+  "install_layout": {
+    "group_name": "Sunrise Group",
+    "program_files_root": "%ProgramFiles%\\Sunrise Group",
+    "app_install_dir": "%ProgramFiles%\\Sunrise Group\\Sunrise Capture",
+    "start_menu_group": "Sunrise Group\\Sunrise Capture",
+    "reuse_existing_group_folder": true,
+    "legacy_standalone_dir": "%ProgramFiles%\\Sunrise Capture",
+    "legacy_cleanup_policy": "known application payload files only; user data is preserved"
+  }
+}
